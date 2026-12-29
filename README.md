@@ -38,5 +38,5 @@ This repository provides a practical introduction to essential Python libraries 
 
 **🎯 Goal:** Learn essential Python libraries through simple theory, practical examples, and hands-on coding.
 <p align="center">
-  <img src="01_Python-Libraries/Python-Libraries.png" alt="EDA Roadmap" width="100%">
+  <img src="01_Python-Libraries/Python_Libraries.png" alt="" width="100%">
 </p>
